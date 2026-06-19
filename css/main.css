@@ -1,0 +1,10 @@
+@import url(layout.css);
+@import url(components.css);
+@import url(base.css);
+@font-face {
+  font-family: 'Airbnb Cereal';
+  src: url('assets/fonts/airbnb-cereal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
