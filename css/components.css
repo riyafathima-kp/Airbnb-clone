@@ -1,0 +1,103 @@
+.title-header-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.title-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222222;
+  font-family: "Airbnb Cereal", arial, sans-serif;
+}
+.arrow-forward-icon span,
+.left-angle-icon span,
+.right-angle-icon span {
+  width: 28px;
+  height: 28px;
+  background-color: #ebebeb;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.title-header-right {
+  display: flex;
+  gap: 5px;
+}
+.left-angle-icon span {
+  color: #c2bfbf;
+}
+.property {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+}
+.property-top {
+  position: relative;
+  width: 100%;
+}
+.property-top img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.image-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 8px;
+  width: 100%;
+}
+.guest-favorite-badge {
+  background: #ebebeb;
+  color: #222222;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 14px;
+  margin-left: 8px;
+  text-align: center;
+}
+.favorite-icon {
+  margin-right: 8px;
+}
+
+.property-details h3 {
+  font-family: "Airbnb Cereal", arial, sans-serif;
+  font-size: 0.9rem;
+}
+.details-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.price {
+  color: #c2bfbf;
+  font-family: "Airbnb Cereal", arial, sans-serif;
+  font-size: 0.8rem;
+}
+.dot {
+  color: #c2bfbf;
+  font-family: "Airbnb Cereal", arial, sans-serif;
+  font-size: 1.2rem;
+}
+.rating {
+  color: #c2bfbf;
+  font-family: "Airbnb Cereal", arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  align-items: flex-end;
+  gap: 3px;
+  margin: 0;
+}
+.rating span {
+  font-size: 0.7rem;
+  color: #c2bfbf;
+}
